@@ -12,5 +12,5 @@ def create_config_class_with_pyjinn_plus(name, source):
 
 def create_config_class_with_addon_mod(name, source):
 	InMemoryCompiler = JavaClass("de.minescript_javaclass_loader.compiler.InMemoryCompiler")
-	compiler = InMemoryCompiler()
+	compiler = InMemoryCompiler.getInstance()
 	return compiler.compileAndLoadClass(name, source)
